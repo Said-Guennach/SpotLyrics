@@ -1,0 +1,11 @@
+# Never commit credentials or signing material
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+local.properties
+node_modules/
+.DS_Store
